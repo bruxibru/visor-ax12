@@ -9,6 +9,15 @@ mirrors its screen, so the picture goes out there too.
 
 Not affiliated with DJI or RadioMaster. Hobby project, provided as is.
 
+![Live image from the O4 on the radio's screen, under the USB report](docs/live.png)
+
+*Screen of the radio: the live image from the O4, under the app's USB report of
+the goggles.*
+
+![The image settings panel](docs/settings.png)
+
+*The settings panel, here over the decoder test.*
+
 ## What is in it
 
 The radio runs Android 9 and its kernel has no driver for the network card the
